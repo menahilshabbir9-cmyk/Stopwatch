@@ -1,0 +1,52 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+.clock{
+
+    background-color: rgb(27, 33, 33);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border:7px solid rgb(107, 102, 102);
+    border-radius: 122px;
+    padding: 40px;
+    margin-top: 30px;
+}
+.time{
+    font-family: monospace;
+    font-size: 7em;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: white;
+}
+button{
+
+    padding: 18px;
+    border-radius: 10px;
+    margin: 4px;
+    border: white;
+    font-size: 22px;
+    color: white;
+
+}
+.start{
+    background-color: hsl(120, 26%, 26%);
+}
+.start:hover{
+    background-color: hsl(120, 31%, 31%);
+}
+.stop{
+    background-color: hsl(0, 74%, 31%);
+}
+.stop:hover{
+    background-color: hsl(0, 48%, 49%);
+}
+.reset{
+    background-color: hsl(240, 58%, 22%);
+}
+.reset:hover{
+    background-color: hsl(240, 28%, 34%);
+}
